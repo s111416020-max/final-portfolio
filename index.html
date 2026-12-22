@@ -1,0 +1,1249 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王緁瑩20</title>
+<link rel="icon" type="image/png" href="assets/images/favicon.png">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+:root {
+  --c1: #F5F0E8;
+  --c2: #DED2C2;
+  --c3: #B9A48E;
+  --c4: #766454;
+  --c5: #40372F;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  background: var(--c1);
+  color: var(--c5);
+  line-height: 1.7;
+  font-size: clamp(16px, 1.15vw, 22px);
+  overflow-wrap: break-word;
+}
+
+img, video {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+.page {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: clamp(12px, 1.6vw, 28px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 1.4vw, 24px);
+}
+
+.card {
+  border: 3px solid var(--c4);
+  border-radius: 22px 26px 20px 24px;
+  box-shadow: 5px 5px 0 var(--c3);
+  padding: 1em 1.4em;
+  min-width: 0;
+}
+
+h2 {
+  display: inline-block;
+  font-size: 1.55em;
+  line-height: 1.4;
+  margin-bottom: .5em;
+  background: linear-gradient(
+    transparent 62%,
+    var(--hl, var(--c3)) 62%
+  );
+  color: var(--c5);
+}
+
+h3 {
+  font-size: 1.1em;
+  margin-bottom: .5em;
+}
+
+details {
+  margin-top: .5em;
+}
+
+summary {
+  cursor: pointer;
+  color: var(--c4);
+  font-weight: 700;
+}
+
+/* 標題區 */
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0 .5em;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 3.6vw, 4rem);
+  letter-spacing: .06em;
+  line-height: 1.3;
+}
+
+.sub {
+  font-style: italic;
+  color: var(--c4);
+  font-size: 1.2em;
+}
+
+.info {
+  display: grid;
+  grid-template-columns: auto minmax(10em, 16em);
+  gap: .4em .6em;
+  align-items: end;
+  font-size: 1.1em;
+}
+
+.info .line {
+  border-bottom: 2px solid var(--c4);
+  min-height: 1.5em;
+  padding-left: .4em;
+}
+
+/* 導覽列 */
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: .2em;
+  background: var(--c5);
+  border-radius: 999px;
+  padding: .4em .8em;
+  box-shadow: 5px 5px 0 var(--c3);
+}
+
+.menu a {
+  flex: 1;
+  text-align: center;
+  color: var(--c1);
+  text-decoration: none;
+  padding: .3em .5em;
+  font-size: 1.15em;
+  letter-spacing: .1em;
+  transition: .2s;
+  white-space: nowrap;
+}
+
+.menu a + a {
+  border-left: 2px solid var(--c4);
+}
+
+.menu a:hover {
+  color: var(--c3);
+}
+
+.menu input {
+  flex: 0 0 14em;
+  min-width: 0;
+  border: 0;
+  border-radius: 999px;
+  padding: .4em 1em;
+  background: var(--c1);
+  color: var(--c5);
+  font: inherit;
+}
+
+/* 自我介紹 */
+
+.intro-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: inherit;
+  min-width: 0;
+}
+
+.photo {
+  padding: 0;
+  overflow: hidden;
+  background: var(--c3);
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  object-fit: cover;
+}
+
+.intro {
+  background: var(--c2);
+  min-width: 0;
+}
+
+.intro-body {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr auto;
+  gap: 1.5em;
+  align-items: center;
+}
+
+.intro-body p {
+  margin-bottom: .3em;
+}
+
+.panda {
+  width: 9em;
+  height: auto;
+}
+
+.name {
+  font-size: 1.5em;
+  font-weight: 700;
+  color: var(--c4);
+}
+
+/* 原本的旅行作品 */
+
+.works {
+  background: var(--c3);
+  --hl: var(--c2);
+}
+
+.work-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: inherit;
+  min-width: 0;
+}
+
+.work {
+  min-width: 0;
+  background: var(--c1);
+  border: 3px solid var(--c4);
+  border-radius: 18px;
+  padding: .9em 1em;
+}
+
+/* 旅行照片 */
+
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .6em;
+  width: 100%;
+}
+
+.thumbs figure {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.thumbs img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  transition: transform .3s ease;
+}
+
+.thumbs img:hover {
+  transform: scale(1.05);
+}
+
+.thumbs figcaption {
+  display: block;
+  width: 100%;
+  font-size: .85em;
+  color: var(--c5);
+  text-align: center;
+  margin-top: .5em;
+  padding-bottom: .3em;
+  line-height: 1.6;
+}
+
+
+
+.thumbs figcaption {
+  font-size: .85em;
+  color: var(--c4);
+  text-align: center;
+  margin-top: .3em;
+}
+
+video {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.work audio {
+  width: 100%;
+  max-width: 100%;
+  height: 2.4em;
+  margin-bottom: .6em;
+}
+
+.work p {
+  font-size: .9em;
+}
+
+/* 學習經歷與聯絡區 */
+
+.bottom-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: inherit;
+  min-width: 0;
+}
+
+.bottom-row .card:not(.contact) {
+  background: var(--c2);
+}
+
+.bottom-row ul {
+  padding-left: 1.3em;
+}
+
+.contact {
+  background: var(--c4);
+  color: var(--c1);
+  --hl: var(--c5);
+}
+
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6em;
+  margin: .6em 0;
+}
+
+.social a {
+  background: var(--c1);
+  color: var(--c5);
+  text-decoration: none;
+  padding: .2em 1em;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.keep {
+  font-style: italic;
+  font-size: 1.4em;
+  margin-top: .3em;
+}
+
+/* 新增：課堂作品 */
+
+.class-works {
+  background: var(--c3);
+  --hl: var(--c2);
+}
+
+.class-work-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.class-work-card {
+  background: var(--c2);
+  border: 3px solid var(--c4);
+  border-radius: 18px;
+  padding: 1em;
+  min-width: 0;
+}
+
+.class-work-card h3 {
+  color: var(--c5);
+  margin-bottom: .6em;
+}
+
+.class-work-card p {
+  font-size: .9em;
+  margin-bottom: .6em;
+}
+
+.class-work-card audio {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: .7em 0;
+}
+
+.class-work-card video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #000;
+  border-radius: 10px;
+}
+
+.class-work-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+  object-position: center;
+  background: #F5F0E8;
+  border-radius: 10px;
+}
+
+.work-description {
+  margin-top: .7em;
+  color: var(--c4);
+}
+
+/* 新增：獨立的創作心得 */
+
+.reflection {
+  width: 100%;
+  background: var(--c2);
+}
+
+.reflection p {
+  line-height: 1.9;
+}
+
+/* 網站構想 */
+
+.note {
+  border: 3px dashed var(--c4);
+  border-radius: 20px;
+  padding: 1em 1.4em;
+  background: var(--c1);
+}
+
+.note strong {
+  font-size: 1.15em;
+}
+
+footer {
+  text-align: center;
+  font-size: .85em;
+  color: var(--c4);
+}
+
+/* 平板版 */
+
+@media (max-width: 1100px) {
+
+  .intro-body {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .panda {
+    grid-column: 1 / -1;
+    margin: 0 auto;
+  }
+
+  .work-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .work-grid .work:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .class-work-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bottom-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact {
+    grid-column: 1 / -1;
+  }
+}
+
+/* 手機版 */
+
+@media (max-width: 768px) {
+
+  body {
+    font-size: 15px;
+  }
+
+  .page {
+    padding: 12px;
+    gap: 14px;
+  }
+
+  .card {
+    padding: .8em 1em;
+    border-width: 2px;
+    border-radius: 16px;
+    box-shadow: 3px 3px 0 var(--c3);
+  }
+
+  h2 {
+    font-size: 1.3em;
+  }
+
+  /* 標題與基本資料 */
+
+  .top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 0 .2em;
+  }
+
+  h1 {
+    font-size: clamp(1.35rem, 6vw, 1.8rem);
+    letter-spacing: .02em;
+  }
+
+  .sub {
+    font-size: .95em;
+  }
+
+  .info {
+    width: 100%;
+    grid-template-columns: auto minmax(0, 1fr);
+    font-size: .9em;
+  }
+
+  /* 導覽列 */
+
+  .menu {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-radius: 18px;
+    padding: .5em;
+    gap: 0;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* 手機版導覽列：維持單行並縮小 */
+
+.menu {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  overflow: visible;
+  border-radius: 18px;
+  padding: .35em .4em;
+  gap: 2px;
+}
+
+.menu a {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: center;
+  font-size: clamp(9px, 2.5vw, 13px);
+  letter-spacing: 0;
+  padding: .3em .15em;
+  white-space: nowrap;
+}
+
+.menu a + a {
+  border-left: 1px solid var(--c4);
+}
+
+.menu input {
+  flex: 0 1 65px;
+  width: 65px;
+  min-width: 0;
+  padding: .25em .3em;
+  font-size: 11px;
+}
+
+  /* 自我介紹 */
+
+  .intro-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .photo {
+    max-height: 300px;
+  }
+
+  .photo img {
+    width: 100%;
+    height: 260px;
+    min-height: 0;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .intro-body {
+    grid-template-columns: 1fr;
+    gap: .6em;
+    font-size: .95em;
+  }
+
+  .intro-body > div {
+    grid-column: auto;
+  }
+
+  .panda {
+    grid-column: auto;
+    grid-row: auto;
+    width: 5em;
+    margin: .5em auto;
+  }
+
+  .name {
+    font-size: 1.3em;
+  }
+
+  /* 原本的旅行作品 */
+
+  .work-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .work-grid .work:first-child {
+    grid-column: auto;
+  }
+
+  .work {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: .9em 0;
+  }
+
+  .work + .work {
+    border-top: 2px solid var(--c4);
+  }
+
+  .thumbs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .7em;
+  }
+
+  .thumbs figure {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .thumbs img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+}
+
+  /* 課堂作品：手機版單欄 */
+
+  .class-work-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .class-work-card {
+    padding: .9em;
+  }
+
+  .class-work-card audio {
+    width: 100%;
+  }
+
+  .class-work-card img {
+  width: 100%;
+  height: 220px;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+  /* 創作心得 */
+
+  .reflection {
+    width: 100%;
+  }
+
+  /* 學習經歷與聯絡區 */
+
+  .bottom-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .bottom-row .card {
+    font-size: .95em;
+  }
+
+  .contact {
+    grid-column: auto;
+    display: block;
+  }
+
+  .contact h2 {
+    font-size: 1.3em;
+  }
+
+  .contact .social {
+    flex-wrap: wrap;
+    margin: .7em 0;
+  }
+
+  .social a {
+    padding: .35em .8em;
+  }
+
+  .contact .keep {
+    font-size: 1.2em;
+    text-align: left;
+  }
+
+  .note {
+    font-size: .9em;
+    padding: .8em 1em;
+    border-width: 2px;
+  }
+
+  footer {
+    font-size: .8em;
+  }
+}
+
+/* 小尺寸手機 */
+
+@media (max-width: 380px) {
+
+  .page {
+    padding: 9px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  .menu a {
+    padding: .35em .55em;
+    font-size: .85em;
+  }
+
+  .thumbs {
+    gap: .45em;
+  }
+
+  .social {
+    gap: .4em;
+  }
+
+  .social a {
+    font-size: .9em;
+  }
+}
+
+</style>
+</head>
+
+<body id="top">
+
+<div class="page">
+
+  <!-- 標題區 -->
+
+  <header class="top">
+    <div>
+      <h1>☆王緁瑩的個人部落格☆</h1>
+      <p class="sub">Music × Travel = My Life ! 🎧</p>
+    </div>
+  </header>
+
+  <!-- 導覽列 -->
+
+  
+<nav class="navbar navbar-expand-lg navbar-light"
+     style="background-color: #DED2C2;">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="#top">
+            Menu
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#myNavbar"
+                aria-controls="myNavbar"
+                aria-expanded="false"
+                aria-label="切換導覽列">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="myNavbar">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#top">首頁</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">自我介紹</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a class="nav-link" href="#education">學經歷</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">個人技能</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#works">個人作品</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#class-works">課堂作品</a>
+                </li>
+
+                
+
+            </ul>
+
+            <form class="d-flex" role="search">
+                <input class="form-control me-2"
+                       type="search"
+                       id="searchInput"
+                       placeholder="搜尋作品..."
+                       aria-label="搜尋">
+                <button class="btn btn-outline-dark"
+                        type="button"
+                        onclick="searchWorks()">
+                    搜尋
+                </button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+
+  <main style="display:contents">
+
+    <!-- 照片與自我介紹 -->
+
+    <div class="intro-row" id="about">
+
+      <div class="card photo">
+        <img src="assets/images/my_photo.jpg" alt="個人照片">
+      </div>
+
+      <section class="card intro">
+
+        <h2>★ 自我介紹</h2>
+
+        <div class="intro-body">
+
+          <div>
+            <p class="name">王緁瑩</p>
+            <p>
+              <a href="https://www.ntue.edu.tw/">
+                <strong>國立台北教育大學</strong>
+              </a>
+              資科系學生
+            </p>
+            <p>記錄生活中每個值得紀念的時刻！</p>
+          </div>
+
+          <div>
+            <p>興趣：聽音樂、旅遊、欣賞風景、看電影追劇</p>
+            <p>最愛音樂：A COLD PLAY by The Kid LAROI</p>
+            <p>最愛電影：《鐵達尼號》 by 詹姆士·卡麥隆</p>
+            <p>最愛地點：淡水沙崙海灘</p>
+          </div>
+
+          <img class="panda" src="assets/images/panda.png" alt="熊貓圖片">
+
+        </div>
+
+        <details>
+          <summary>閱讀完整介紹</summary>
+          <p>
+            我是一位資訊科學系的學生，平時喜歡接觸不同的資訊科技，
+            也會學習程式設計相關的知識，希望能在大學生活中累積更多經驗，
+            學習自己有興趣的事物，並完成一些想做的目標。
+          </p>
+          <p>
+            生活中，我喜歡聽音樂、旅遊、欣賞風景，也喜歡看電影和追劇。
+            希望透過這個部落格記錄自己的日常生活、興趣愛好，
+            以及生活中遇到的大小事，分享每一段值得紀錄的回憶。
+          </p>
+        </details>
+
+      </section>
+
+    </div>
+
+     <div class="bottom-row">
+
+      <section class="card" id="education">
+
+        <h2>🎓 個人學經歷</h2>
+        <p>教育背景:</p>
+        <p>國立台北教育大學</p>
+        <p>
+          科系：資訊科學系</p>
+          學習領域：資訊科技、程式設計、網頁設計</p>
+
+        <p>個人學經歷:</p>
+        <p>
+          運用 HTML、CSS、boostrap製作個人網站</p>
+
+        <p>專業技能或擅長工具:</p>
+        <p>多媒體:
+Suno AI、
+Lyria、
+影片剪輯</p>
+ 
+      </section>
+
+      <section class="card" id="skills">
+        <h2>💡 個人技能展示</h2>
+        <p>專業技能:</p>
+        <ul>
+          <li>HTML 網頁架構</li>
+          <li>CSS 網頁樣式設計</li>
+          <li>Bootstrap 5 網頁排版</li>
+          <li>網頁版面規劃</li>
+        </ul>
+
+        <p>軟體與工具應用:</p>
+        <ul>
+          <li>Suno AI 音樂生成</li>
+          <li>Google Lyria AI 音樂創作</li>
+          <li>影音製作與微電影創作</li>
+          
+        </ul>
+
+      </section>
+      
+
+    </div>
+
+
+    <!-- 原本的旅行照片與作品 -->
+
+    <section class="card works" id="works">
+
+      <h2>🎨 個人作品</h2>
+
+      <div class="work-grid">
+
+        <div class="work">
+
+          <h3>旅行照片集</h3>
+
+          <div class="thumbs">
+
+            <figure>
+              <img src="assets/images/hokkaido.jpg" alt="北海道薄野街道">
+              <figcaption>北海道薄野</figcaption>
+            </figure>
+
+            <figure>
+              <img src="assets/images/ocean.jpg" alt="淡水沙崙海灘日落">
+              <figcaption>淡水沙崙海灘</figcaption>
+            </figure>
+
+            <figure>
+              <img src="assets/images/taichung.jpg" alt="台中一中街">
+              <figcaption>台中一中街</figcaption>
+            </figure>
+
+          </div>
+
+        </div>
+
+        <div class="work">
+          <h3>喜歡的影片</h3>
+          <video controls>
+            <source src="assets/video/videoplayback.mp4" type="video/mp4">
+          </video>
+        </div>
+
+        <div class="work">
+          <h3>喜歡的音樂</h3>
+
+          <p>The Kid LAROI - A COLD PLAY</p>
+          <audio controls>
+            <source src="assets/audio/music.mp3" type="audio/mpeg">
+          </audio>
+
+          <p>Daniel Caesar - Disillusioned</p>
+          <audio controls>
+            <source src="assets/audio/music2.mp3" type="audio/mpeg">
+          </audio>
+
+          <p>SETI - Forget it ft. Mac Ova Seas</p>
+          <audio controls>
+            <source src="assets/audio/music3.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- 新增：課堂作品 -->
+
+    <section class="card class-works" id="class-works">
+
+      <h2>📚 課堂作品</h2>
+
+      <div class="class-work-grid">
+
+        <!-- 課堂音訊 -->
+
+        <article class="class-work-card">
+
+          <h3>🎧 作品一：Lyria 3.5 生成式音樂</h3>
+
+          <audio controls>
+            <source src="assets/audio/4.mp3" type="audio/mpeg">
+          </audio>
+            <figcaption>10/06</figcaption>
+            <figcaption>創作說明:使用 Google Lyria 嘗試創作音樂，透過不同的描述和風格，生成自己喜歡的旋律。</figcaption>
+            <figcaption>使用工具:google Lyria 3.5</figcaption>
+        </article>
+
+        <!-- 課堂影片 -->
+
+        <article class="class-work-card">
+
+          <h3>🎧 作品二：Suno AI</h3>
+
+          <img src="assets/images/suno.png" alt="Suno">
+              <figcaption>10/13</figcaption>
+              <figcaption>創作說明:利用 Suno AI 輸入歌曲主題與風格，讓 AI 生成完整歌曲，並透過不同的音樂設定，嘗試呈現想要的旋律與感覺。</figcaption>
+              <figcaption>使用工具:suno ai</figcaption>
+        </article>
+
+        <article class="class-work-card">
+
+          <h3>🎧 作品三：微電影</h3>
+
+          <video controls>
+            <source src="assets/video/微電影.mp4" type="video/mp4">
+          </video>
+              <figcaption>10/20</figcaption>
+              <figcaption>作品名稱:聲歷其境</figcaption>
+
+        </article>
+
+        <!-- 課堂圖片 -->
+
+      </div>
+
+      
+
+      <div class="class-work-grid">
+
+        <!-- 課堂音訊 -->
+        
+        <article class="class-work-card">
+
+          <h3>🎧 作品四：我的礁島想像</h3>
+
+          <img src="assets/images/礁島.png" alt="作品預覽">
+          
+              <figcaption>09/22</figcaption>
+              <figcaption>創作理念:將礁島設計成寫實的熱帶海島，加入清澈海水、白沙、茂密叢林與奇岩怪石，營造自然寧靜的氛圍。</figcaption>
+              <figcaption>使用工具:Gemini</figcaption>
+          <a href="assets/pdf/0922.pdf" target="_blank" class="pdf-btn">
+  📄 查看我的 PDF 作品
+</a>
+
+        </article>
+
+        <article class="class-work-card">
+
+          <h3>🎧 作品五：從AI商品到廣告文案</h3>
+
+          <img src="assets/images/廣告.png" alt="規劃稿">
+              <figcaption>09/29</figcaption>
+              <figcaption>作品名稱:星光氣泡飲</figcaption>
+              <figcaption>文案:一口喝下星光，讓夢幻在舌尖綻放！</figcaption>
+              <figcaption>創作理念:
+以夢幻、潮流的風格打造吸睛的飲料包裝，透過紫藍漸層與星光元素營造獨特視覺效果，讓產品更有特色，也希望未來能加入更多美味感，讓設計更加完整。</figcaption>
+              <figcaption>使用工具:ChatGpt</figcaption>
+              <a href="assets/pdf/0929.pdf" target="_blank" class="pdf-btn">
+  📄 查看我的 PDF 作品
+</a>
+
+
+        </article>
+
+
+
+        <article class="class-work-card">
+
+          <h3>🎬 作品六：新人報到表單設計</h3>
+
+          <img src="assets/images/新人報到表單.png" alt="新人報到表單">
+              <figcaption>11/24</figcaption>
+
+        </article>
+
+        <article class="class-work-card">
+
+          <h3>🎬 作品七：CSS Basics</h3>
+
+          <img src="assets/images/作品2.png" alt="solar system">
+              <figcaption>12/01</figcaption>
+
+        </article>
+
+        <!-- 課堂圖片 -->
+
+        <article class="class-work-card">
+
+          <h3>🖼️ 作品八：CSS Hands-on</h3>
+
+          <img src="assets/images/作品3.png" alt="攝影社">
+              <figcaption>12/08</figcaption>
+
+        </article>
+
+        <article class="class-work-card">
+
+          <h3>🖼️ 作品九：HTML與CSS網頁實作</h3>
+
+          <img src="assets/images/光影.png" alt="北海道薄野街道">
+              <figcaption>12/15</figcaption>
+
+        </article>
+
+      </div>
+
+
+    </section>
+
+
+    <!-- 未來目標與創作心得 -->
+
+    <div class="bottom-row">
+
+      <section class="card" id="learning">
+
+        <h2>🎓 未來目標</h2>
+
+        <ul>
+          <li>學習穿搭</li>
+          <li>打理身材</li>
+          <li>把英文學好</li>
+          <li>精通至少一種程式語言</li>
+          <li>賺一堆Money</li>
+          <li>去世界各地看看</li>
+        </ul>
+
+      </section>
+
+      <section class="card" id="learning">
+        <h2>💡 創作心得</h2>
+        <p>
+        這次透過 HTML 製作自己的個人部落格，讓我對網頁設計有了更多的認識及興趣。
+        從一開始的架構設定，到後來加入文字、圖片及調整版面配置，
+        過程中也遇到一些需要修改和調整的地方。
+        透過這次實作，我學會了如何運用 HTML 建立基本的網頁內容，
+        也更了解網頁是如何呈現出來的。
+      </p>
+
+      <details>
+        <summary>展開全文</summary>
+
+        <p>
+          這次我選擇以自己的日常生活和興趣作為部落格主題，
+          將平常喜歡的音樂、旅遊、風景、電影和追劇等內容融入其中。
+          雖然還有很多可以進步的地方，但完成後很有成就感，
+          也希望未來能學習更多網頁設計的技巧，讓自己的網頁變得更加豐富。
+        </p>
+
+      </details>
+
+      </section>
+
+    </div>
+
+    <!-- 網站構想 -->
+
+    <section class="note">
+
+      <strong>💡 網站構想簡述：</strong>
+
+      在這個部落格中，將分享我的日常生活點滴、興趣愛好，
+      記錄每個值得紀念的時刻與成長過程。
+
+    </section>
+
+  </main>
+
+  <footer>
+    最後更新日期：2026年12月15日
+  </footer>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function searchWorks() {
+    // 取得搜尋欄輸入的文字
+    let keyword = document.getElementById("searchInput").value
+        .trim()
+        .toLowerCase();
+
+    // 取得所有課堂作品卡片
+    let works = document.querySelectorAll(".class-work-card");
+
+    let found = false;
+
+    works.forEach(function(work) {
+        let content = work.innerText.toLowerCase();
+
+        if (content.includes(keyword)) {
+            work.style.display = "";
+            found = true;
+        } else {
+            work.style.display = "none";
+        }
+    });
+
+    if (keyword === "") {
+        works.forEach(function(work) {
+            work.style.display = "";
+        });
+        return;
+    }
+
+    if (!found) {
+        alert("找不到相關作品！");
+    }
+}
+</script>
+</body>
+</html>
